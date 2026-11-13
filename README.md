@@ -12,4 +12,4 @@ Using [Racket](https://racket-lang.org/) with the sicp package
 ## Contributing
 
 The GitHub repository is a read-only mirror for the real, open-source code of sicp-exercises. Its home is Forgejo, at
-https://git.techcraftsmen.net/artur-rios/sicp-exercises. If you want to contribute, e-mail me at arturdev@duck.com.
+<https://git.techcraftsmen.net/artur-rios/sicp-exercises>. If you want to contribute, e-mail me at <arturdev@duck.com>.
