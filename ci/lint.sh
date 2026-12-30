@@ -18,14 +18,14 @@ set -euo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")/.."
 
 # renovate: datasource=npm depName=markdownlint-cli2
-MARKDOWNLINT_CLI2_VERSION=0.24.0
+MARKDOWNLINT_CLI2_VERSION=0.25.0
 # renovate: datasource=pypi depName=codespell
 CODESPELL_VERSION=2.4.3
 CODESPELL_SHA256=cbe085e331227b37bb86ef8bddd08dc768c704ee9a07ca869852c093fa2793e2
 # renovate: datasource=github-tags depName=racket/racket extractVersion=^v(?<version>.+)$
-RACKET_VERSION=9.3
-RACKET_SHA256_X86_64=8f469b7e93645fc876594470d884775aafff7688f530fd38be873fb44c71ca6a
-RACKET_SHA256_AARCH64=221a1f77ba11ab090ec5ff77c5a95abfe1f72d3b8b879d694fc5d807567015be
+RACKET_VERSION=9.4
+RACKET_SHA256_X86_64=6737d596215a0e94b16d965d050829069357cb1c2bac966cd0c9491bcf9efd0e
+RACKET_SHA256_AARCH64=87a71166969c2d84bebac0490299257730b0f79dbe0f21cad8f8671311349d87
 
 tools=$(mktemp -d)
 trap 'rm -rf "$tools"' EXIT
